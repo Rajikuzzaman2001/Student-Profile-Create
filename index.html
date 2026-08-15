@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Create Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1><span class="green">Create</span> <i>Profile</i></h1>
+
+  <form id="myForm">
+
+    <h2>General Information</h2>
+
+    <label>First Name</label>
+    <input type="text" id="fname" placeholder="Enter First Name">
+
+    <label>Last Name</label>
+    <input type="text" id="lname" placeholder="Enter Last Name">
+
+    <label>Department</label>
+    <select id="dept">
+      <option>CSE</option>
+      <option>EEE</option>
+      <option>BBA</option>
+    </select>
+
+    <label>ID No</label>
+    <input type="text" id="idno" placeholder="Ex-2003008">
+
+    <label>Session</label>
+    <input type="text" id="session" placeholder="Ex-2020-2021">
+
+    <label>Semester</label>
+    <select id="semester">
+      <option>1st year odd semester</option>
+      <option>1st year even semester</option>
+      <option>2nd year odd semester</option>
+    </select>
+
+    <label>Blood Group</label>
+    <input type="text" id="blood" placeholder="Enter Blood Group">
+
+    <label>Date of Birth</label>
+    <input type="date" id="dob">
+
+    <h2>Contact Information</h2>
+
+    <label>Mobile No.</label>
+    <input type="text" id="mobile" placeholder="Enter Phone No.">
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <h2>Security Information</h2>
+
+    <label>Password</label>
+    <input type="password" id="pass" placeholder="Enter strong password">
+
+    <h2>Address Information</h2>
+
+    <label>Permanent Address</label>
+    <input type="text" id="paddress" placeholder="Enter Permanent Address">
+
+    <label>Present Address or Hall Name</label>
+    <input type="text" id="caddress" placeholder="Enter Present Address">
+
+    <button type="button" onclick="createProfile()">Create</button>
+
+    <p id="msg"></p>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
